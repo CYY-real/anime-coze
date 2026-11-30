@@ -1,20 +1,4 @@
 {
-  "2026-10-31": [
-    {
-      "tmdbId": "228429",
-      "name": "斗罗大陆Ⅱ绝世唐门",
-      "latestSeason": 1,
-      "latestEpisode": 177,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "106449",
-      "name": "凡人修仙传",
-      "latestSeason": 1,
-      "latestEpisode": 198,
-      "source": "6789kb"
-    }
-  ],
   "2026-11-01": [
     {
       "tmdbId": "127473",
@@ -353,5 +337,6 @@
       "latestEpisode": 169,
       "source": "6789kb"
     }
-  ]
+  ],
+  "2026-11-30": []
 }
