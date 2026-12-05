@@ -1,5 +1,4 @@
 {
-  "2026-11-05": [],
   "2026-11-06": [
     {
       "tmdbId": "228429",
@@ -299,6 +298,22 @@
       "name": "沧元图",
       "latestSeason": 1,
       "latestEpisode": 106,
+      "source": "6789kb"
+    }
+  ],
+  "2026-12-05": [
+    {
+      "tmdbId": "106449",
+      "name": "凡人修仙传",
+      "latestSeason": 1,
+      "latestEpisode": 203,
+      "source": "6789kb"
+    },
+    {
+      "tmdbId": "228429",
+      "name": "斗罗大陆Ⅱ绝世唐门",
+      "latestSeason": 1,
+      "latestEpisode": 182,
       "source": "6789kb"
     }
   ]
