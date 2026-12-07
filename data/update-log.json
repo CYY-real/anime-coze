@@ -1,20 +1,4 @@
 {
-  "2026-11-07": [
-    {
-      "tmdbId": "127473",
-      "name": "眷思量",
-      "latestSeason": 2,
-      "latestEpisode": 15,
-      "source": "tmdb"
-    },
-    {
-      "tmdbId": "285709",
-      "name": "圣墟",
-      "latestSeason": 1,
-      "latestEpisode": 0,
-      "source": "tmdb"
-    }
-  ],
   "2026-11-08": [
     {
       "tmdbId": "106449",
@@ -309,5 +293,6 @@
       "latestEpisode": 170,
       "source": "6789kb"
     }
-  ]
+  ],
+  "2026-12-07": []
 }
