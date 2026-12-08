@@ -1,34 +1,4 @@
 {
-  "2026-11-08": [
-    {
-      "tmdbId": "106449",
-      "name": "凡人修仙传",
-      "latestSeason": 1,
-      "latestEpisode": 199,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "127473",
-      "name": "眷思量",
-      "latestSeason": 2,
-      "latestEpisode": 30,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "285709",
-      "name": "圣墟",
-      "latestSeason": 1,
-      "latestEpisode": 1,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "223911",
-      "name": "仙逆",
-      "latestSeason": 1,
-      "latestEpisode": 166,
-      "source": "6789kb"
-    }
-  ],
   "2026-11-09": [],
   "2026-11-10": [
     {
@@ -294,5 +264,6 @@
       "source": "6789kb"
     }
   ],
-  "2026-12-07": []
+  "2026-12-07": [],
+  "2026-12-08": []
 }
