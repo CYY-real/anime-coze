@@ -265,5 +265,13 @@
       "source": "6789kb"
     }
   ],
-  "2026-12-12": []
+  "2026-12-12": [
+    {
+      "tmdbId": "106449",
+      "name": "凡人修仙传",
+      "latestSeason": 1,
+      "latestEpisode": 204,
+      "source": "6789kb"
+    }
+  ]
 }
