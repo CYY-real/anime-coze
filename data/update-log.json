@@ -1,34 +1,4 @@
 {
-  "2026-11-18": [
-    {
-      "tmdbId": "127473",
-      "name": "眷思量",
-      "latestSeason": 2,
-      "latestEpisode": 30,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "218642",
-      "name": "师兄啊师兄",
-      "latestSeason": 1,
-      "latestEpisode": 168,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "224839",
-      "name": "遮天",
-      "latestSeason": 1,
-      "latestEpisode": 190,
-      "source": "6789kb"
-    },
-    {
-      "tmdbId": "285709",
-      "name": "圣墟",
-      "latestSeason": 1,
-      "latestEpisode": 1,
-      "source": "6789kb"
-    }
-  ],
   "2026-11-19": [],
   "2026-11-20": [
     {
@@ -243,5 +213,6 @@
     }
   ],
   "2026-12-16": [],
-  "2026-12-17": []
+  "2026-12-17": [],
+  "2026-12-18": []
 }
