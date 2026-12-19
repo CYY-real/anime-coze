@@ -1,5 +1,4 @@
 {
-  "2026-11-19": [],
   "2026-11-20": [
     {
       "tmdbId": "229192",
@@ -220,6 +219,15 @@
       "name": "沧元图",
       "latestSeason": 1,
       "latestEpisode": 108,
+      "source": "6789kb"
+    }
+  ],
+  "2026-12-19": [
+    {
+      "tmdbId": "228429",
+      "name": "斗罗大陆Ⅱ绝世唐门",
+      "latestSeason": 1,
+      "latestEpisode": 184,
       "source": "6789kb"
     }
   ]
