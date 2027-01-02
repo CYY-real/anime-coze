@@ -1,5 +1,4 @@
 {
-  "2026-12-03": [],
   "2026-12-04": [
     {
       "tmdbId": "229192",
@@ -227,6 +226,15 @@
       "name": "完美世界",
       "latestSeason": 1,
       "latestEpisode": 290,
+      "source": "tmdb"
+    }
+  ],
+  "2027-01-02": [
+    {
+      "tmdbId": "228429",
+      "name": "斗罗大陆Ⅱ绝世唐门",
+      "latestSeason": 1,
+      "latestEpisode": 186,
       "source": "tmdb"
     }
   ]
